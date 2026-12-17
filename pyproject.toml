@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-audit"
+version = "1.0.0"
+description = "Free, local, zero-dependency audit of MCP client config files for spend/security leaks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "NextEleven LLC" }]
+keywords = ["mcp", "model-context-protocol", "security", "audit", "ai-agents"]
+
+[project.scripts]
+mcp-audit = "mcp_audit:main"
+
+[project.urls]
+Homepage = "https://nexteleven.dev/security"
+Repository = "https://github.com/seanebones-lang/mcp-audit-sample"
+
+[tool.setuptools]
+py-modules = ["mcp_audit"]

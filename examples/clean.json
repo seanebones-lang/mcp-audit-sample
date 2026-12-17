@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2025.3.28",
+        "/Users/example/projects/my-app"
+      ],
+      "command": "npx",
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY}"
+      },
+      "timeout": 30
+    },
+    "remote-tools": {
+      "headers": {
+        "Authorization": "Bearer ${MCP_REMOTE_TOKEN}"
+      },
+      "timeout": 30,
+      "url": "https://mcp.example.com/sse"
+    }
+  }
+}

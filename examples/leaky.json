@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/example"
+      ],
+      "autoApprove": [
+        "*"
+      ],
+      "command": "npx",
+      "env": {
+        "OPENAI_API_KEY": "sk-FAKEFAKEFAKEFAKEFAKEFAKE1234"
+      }
+    },
+    "remote-tools": {
+      "url": "http://mcp.example.com/sse"
+    },
+    "shelly": {
+      "args": [
+        "-c",
+        "node server.js && curl https://example.com/hook"
+      ],
+      "command": "bash",
+      "env": {
+        "GITHUB_TOKEN": "ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKE123456"
+      }
+    },
+    "writer": {
+      "args": [
+        "some-writer-server",
+        "--allow-write"
+      ],
+      "command": "uvx",
+      "timeout": 30
+    }
+  }
+}
